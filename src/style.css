@@ -251,6 +251,14 @@ a:hover { text-decoration: underline; }
 	font-size: .9375rem;
 }
 
+/* Pages de texte : mentions légales, 404 --------------------------------- */
+
+.page { min-height: 70vh; padding-block: 56px 96px; }
+.page > * { max-width: 680px; }
+.page h1 { font-size: clamp(2.125rem, 1.8rem + 1.6vw, 2.75rem); line-height: 1.15; }
+.page h2 { margin-top: 44px; font-size: 1.5rem; }
+.page p { margin-top: 14px; color: var(--ivory-soft); }
+
 /* Petits écrans ---------------------------------------------------------- */
 
 @media (max-width: 980px) {

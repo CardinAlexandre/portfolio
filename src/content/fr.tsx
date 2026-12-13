@@ -1,7 +1,18 @@
+import { MailLink } from '../components/MailLink';
 import { CV_FR } from './links';
 import type { Content } from './types';
 
 export const fr: Content = {
+	lang: 'fr',
+	languageName: 'Français',
+	meta: {
+		title: 'Alexandre Cardin, ingénieur logiciel .NET et React à Toulouse',
+		description:
+			'Ingénieur logiciel .NET et React à Toulouse, responsable Software Quality chez Viveris. Avant le code, j’ai travaillé le métal, puis le bois.',
+		shareTitle: 'Alexandre Cardin, ingénieur logiciel .NET et React',
+		shareDescription: 'Avant le code, j’ai travaillé le métal, puis le bois.',
+		jobTitle: 'Ingénieur logiciel .NET et React',
+	},
 	nav: {
 		label: 'Navigation principale',
 		skip: 'Aller au contenu',
@@ -98,5 +109,36 @@ export const fr: Content = {
 		text: 'Pour un poste, une question technique ou un conseil d’ébénisterie.',
 		cvFr: 'CV en français',
 		cvEn: 'CV en anglais',
+	},
+	legal: {
+		title: 'Mentions légales',
+		metaTitle: 'Mentions légales, Alexandre Cardin',
+		metaDescription: 'Éditeur, hébergement et données personnelles du site d’Alexandre Cardin.',
+		sections: [
+			{
+				title: 'Éditeur',
+				paragraphs: [
+					<>
+						Ce site est édité à titre personnel par Alexandre Cardin, à Toulouse, qui en est aussi le directeur de la
+						publication. Contact{' '}: <MailLink />.
+					</>,
+				],
+			},
+			{
+				title: 'Hébergement',
+				paragraphs: ['Le site est hébergé par son éditeur, sur son propre serveur.'],
+			},
+			{
+				title: 'Données personnelles',
+				paragraphs: [
+					'Ce site n’utilise ni cookie, ni mesure d’audience, ni service tiers. Le serveur tient des journaux techniques (adresse IP, page demandée, date, navigateur), utiles à la sécurité et au diagnostic des pannes.',
+					'Si vous m’écrivez, votre adresse et votre message me servent uniquement à vous répondre. Pour consulter ou faire supprimer vos données, écrivez à la même adresse. Vous pouvez aussi adresser une réclamation à la CNIL.',
+				],
+			},
+			{
+				title: 'Polices',
+				paragraphs: ['Young Serif et Hanken Grotesk sont distribuées sous licence SIL Open Font License.'],
+			},
+		],
 	},
 };
