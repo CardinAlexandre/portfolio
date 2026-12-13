@@ -14,6 +14,7 @@ export interface Job {
 export interface Content {
 	lang: Lang;
 	languageName: string;
+	meta: { title: string; description: string; shareTitle: string; shareDescription: string; jobTitle: string };
 	nav: { label: string; skip: string; home: string; path: string; work: string; project: string; contact: string };
 	hero: { title: [string, string]; lead: string; intro: ReactNode; downloadCv: string; cvFile: string; illustration: string };
 	path: { title: string; steps: { date: string; name: string; text: string; material?: Material }[]; more: string };

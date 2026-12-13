@@ -1,10 +1,15 @@
 import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import { App } from './App';
 import './style.css';
 
-createRoot(document.getElementById('root')!).render(
+const root = document.getElementById('root')!;
+const app = (
 	<StrictMode>
 		<App path={window.location.pathname} />
-	</StrictMode>,
+	</StrictMode>
 );
+
+// En production la page est déjà générée, en développement elle est vide.
+if (root.firstElementChild) hydrateRoot(root, app);
+else createRoot(root).render(app);
