@@ -5,6 +5,14 @@ import type { Content } from './types';
 export const fr: Content = {
 	lang: 'fr',
 	languageName: 'Français',
+	meta: {
+		title: 'Alexandre Cardin, ingénieur logiciel .NET et React à Toulouse',
+		description:
+			'Ingénieur logiciel .NET et React à Toulouse, responsable Software Quality chez Viveris. Avant le code, j’ai travaillé le métal, puis le bois.',
+		shareTitle: 'Alexandre Cardin, ingénieur logiciel .NET et React',
+		shareDescription: 'Avant le code, j’ai travaillé le métal, puis le bois.',
+		jobTitle: 'Ingénieur logiciel .NET et React',
+	},
 	nav: {
 		label: 'Navigation principale',
 		skip: 'Aller au contenu',

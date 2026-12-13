@@ -5,6 +5,14 @@ import type { Content } from './types';
 export const en: Content = {
 	lang: 'en',
 	languageName: 'English',
+	meta: {
+		title: 'Alexandre Cardin, .NET and React software engineer in Toulouse',
+		description:
+			'.NET and React software engineer in Toulouse, France, and Software Quality Lead at Viveris. Before code, I worked with metal, then wood.',
+		shareTitle: 'Alexandre Cardin, .NET and React software engineer',
+		shareDescription: 'Before code, I worked with metal, then wood.',
+		jobTitle: '.NET and React software engineer',
+	},
 	nav: {
 		label: 'Main navigation',
 		skip: 'Skip to content',

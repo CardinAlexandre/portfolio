@@ -7,6 +7,9 @@ export interface Route {
 	page: PageName;
 }
 
+export const SITE_URL = 'https://welcome.cardinalexandre.fr';
+export const NOT_FOUND_PATH = '/404.html';
+
 export const routes: Route[] = [
 	{ path: '/', lang: 'fr', page: 'home' },
 	{ path: '/en/', lang: 'en', page: 'home' },
