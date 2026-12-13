@@ -158,6 +158,30 @@ a:hover { text-decoration: underline; }
 .wood { color: var(--wood-bright); }
 .code { color: var(--mint); }
 
+/* Expérience ------------------------------------------------------------- */
+
+.work { padding-block: 86px; background: var(--night-raised); }
+
+.work__list { display: grid; gap: 50px; margin-top: 44px; }
+
+.job { display: grid; grid-template-columns: 216px minmax(0, 1fr); }
+.job__date { padding-top: 4px; color: var(--mist); font-size: 1rem; }
+.job h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.4; }
+.job__company { color: var(--copper); }
+.job__text { max-width: 680px; margin-top: 12px; color: var(--ivory-soft); }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.tags li {
+	padding: 3px 12px;
+	background: var(--slate);
+	color: var(--ivory-soft);
+	border-radius: var(--radius);
+	font-size: .9375rem;
+	line-height: 1.5;
+}
+
+.work__more { margin-top: 56px; color: var(--mist); }
+
 /* Pied de page ----------------------------------------------------------- */
 
 .footer {

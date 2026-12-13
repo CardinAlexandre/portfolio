@@ -50,4 +50,39 @@ export const fr: Content = {
 		],
 		more: 'Le reste du temps : basket, tennis, moto et randonnée.',
 	},
+	work: {
+		title: 'Expérience',
+		tagsLabel: 'Technologies',
+		jobs: [
+			{
+				date: 'Depuis juillet 2024',
+				title: 'Ingénieur logiciel, responsable Software Quality',
+				company: 'Viveris',
+				text: 'Système de gestion de flotte pour un leader mondial des engins de construction. Je développe des fonctionnalités de bout en bout dans une équipe Scrum internationale. Côté qualité, je co-pilote SonarQube, MegaLinter et xUnit, et je mets en place la génération des rapports de tests et de sécurité.',
+				tags: ['C#', '.NET', 'React', 'TypeScript', 'gRPC', 'SignalR', 'RabbitMQ', 'DDS', 'Redis', 'Docker'],
+			},
+			{
+				date: '2022 – 2024',
+				title: 'Développeur .NET',
+				company: 'Illinks',
+				text: 'Gestion électronique de documents pour experts-comptables. J’ai intégré l’API Sage 100 pour synchroniser les données comptables, développé les API des liasses fiscales et contribué à la CI/CD.',
+				tags: ['C#', '.NET', 'Angular', 'SQL Server', 'Azure', 'Azure DevOps'],
+			},
+			{
+				date: '2020 – 2021',
+				title: 'Développeur React en alternance',
+				company: 'MaestrIA',
+				text: 'Tableaux de bord temps réel pour un centre de supervision en cybersécurité.',
+				tags: ['React', 'Redux', 'API REST'],
+			},
+			{
+				date: '2019 – 2020',
+				title: 'Développeur fullstack',
+				company: 'Freelance',
+				text: 'Applications web pour plusieurs clients, de la conception au déploiement.',
+				tags: ['Java', 'Spring Boot', 'React'],
+			},
+		],
+		more: 'Certifications : Microsoft Applied Skills, application web ASP.NET Core (2025), et anglais B2 Cambridge.',
+	},
 };
