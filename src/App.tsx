@@ -1,3 +1,6 @@
+import { fr } from './content/fr';
+import { Home } from './pages/Home';
+
 export function App() {
-	return <h1>Alexandre Cardin</h1>;
+	return <Home content={fr} />;
 }
