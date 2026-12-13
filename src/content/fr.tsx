@@ -21,4 +21,33 @@ export const fr: Content = {
 		illustration:
 			'Trois matières assemblées : une tôle soudée, une planche taillée en queues d’aronde et des lignes de code.',
 	},
+	path: {
+		title: 'Mon parcours en quatre lignes',
+		steps: [
+			{
+				date: '2010 – 2011',
+				name: 'Le métal.',
+				material: 'metal',
+				text: 'Chaudronnier en construction navale chez Piriou, en alternance avec les Compagnons du Devoir.',
+			},
+			{
+				date: '2015 – 2018',
+				name: 'Le bois.',
+				material: 'wood',
+				text: 'Trois ans d’ébénisterie au Québec, à concevoir et fabriquer du mobilier.',
+			},
+			{
+				date: '2018 – 2021',
+				name: 'Le code.',
+				material: 'code',
+				text: 'Piscine de 42, Wild Code School, puis une licence en alternance à Toulouse.',
+			},
+			{
+				date: 'Depuis 2022',
+				name: 'Aujourd’hui.',
+				text: 'Développeur .NET chez Illinks, puis ingénieur logiciel chez Viveris.',
+			},
+		],
+		more: 'Le reste du temps : basket, tennis, moto et randonnée.',
+	},
 };

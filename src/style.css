@@ -143,6 +143,21 @@ a:hover { text-decoration: underline; }
 
 .hero__actions .link { padding-block: 10px; font-size: 1.0625rem; }
 
+/* Parcours --------------------------------------------------------------- */
+
+.path { padding-bottom: 100px; }
+
+.path__list { display: grid; gap: 18px; margin-top: 30px; }
+
+.path__row { display: grid; grid-template-columns: 168px minmax(0, 690px); }
+.path__row dt, .path__more { color: var(--mist); }
+.path__row strong { font-weight: 700; }
+.path__more { margin-top: 27px; }
+
+.metal { color: var(--steel); }
+.wood { color: var(--wood-bright); }
+.code { color: var(--mint); }
+
 /* Pied de page ----------------------------------------------------------- */
 
 .footer {
