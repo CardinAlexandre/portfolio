@@ -93,4 +93,10 @@ export const fr: Content = {
 		gateway: 'Passerelle d’API',
 		services: 'Microservices .NET 8',
 	},
+	contact: {
+		title: 'Écrivez-moi',
+		text: 'Pour un poste, une question technique ou un conseil d’ébénisterie.',
+		cvFr: 'CV en français',
+		cvEn: 'CV en anglais',
+	},
 };

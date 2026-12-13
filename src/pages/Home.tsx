@@ -1,3 +1,4 @@
+import { Contact } from '../components/Contact';
 import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { Hero } from '../components/Hero';
@@ -16,12 +17,14 @@ export function Home({ content }: { content: Content }) {
 				<a href="#path">{content.nav.path}</a>
 				<a href="#work">{content.nav.work}</a>
 				<a href="#project">{content.nav.project}</a>
+				<a href="#contact">{content.nav.contact}</a>
 			</Header>
 			<main id="content">
 				<Hero hero={content.hero} />
 				<Path path={content.path} />
 				<Work work={content.work} />
 				<Project project={content.project} />
+				<Contact contact={content.contact} />
 			</main>
 			<Footer />
 		</>
