@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 40 1210 1290" width="1210" height="1290">
+	<defs>
+		<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#c2d0d0"/><stop offset=".45" stop-color="#a5b6ba"/><stop offset="1" stop-color="#87999c"/>
+		</linearGradient>
+		<linearGradient id="timber" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#c67f53"/><stop offset="1" stop-color="#ad6b42"/>
+		</linearGradient>
+	</defs>
+
+	<!-- Le code -->
+	<rect x="120" y="98" width="1123" height="1226" rx="14" fill="#0b1a1d"/>
+	<rect x="86" y="486" width="1088" height="804" rx="10" fill="#1a3a41"/>
+	<g>
+		<rect x="164" y="1036" width="181" height="26" rx="13" fill="#eea980"/>
+		<rect x="365" y="1036" width="364" height="26" rx="13" fill="#f3ede0"/>
+		<rect x="256" y="1111" width="267" height="26" rx="13" fill="#8fc7bb"/>
+		<rect x="543" y="1111" width="404" height="26" rx="13" fill="#5d8284"/>
+		<rect x="256" y="1185" width="141" height="26" rx="13" fill="#eea980"/>
+		<rect x="417" y="1185" width="289" height="26" rx="13" fill="#f3ede0"/>
+		<rect x="726" y="1185" width="152" height="26" rx="13" fill="#8fc7bb"/>
+	</g>
+
+	<!-- Le bois, en queues d'aronde -->
+	<g>
+		<path fill="url(#timber)" stroke="#11262b" stroke-width="8" stroke-linejoin="round" d="M86 482H1174V826H1104L1138 968H940L974 826H832L866 968H668L702 826H560L594 968H396L430 826H288L322 968H124L158 826H86Z"/>
+		<g fill="none" stroke="#8f5430" stroke-width="6" stroke-linecap="round">
+			<path d="M115 545C340 525 450 567 590 567S890 510 1146 551"/>
+			<path d="M115 608C320 593 420 645 560 645S680 608 770 608S1010 602 1146 614"/>
+			<path d="M115 677C320 673 430 727 585 727S720 677 820 677S1010 683 1146 677"/>
+			<path d="M115 746C330 746 480 786 630 786S890 737 1146 751"/>
+			<ellipse cx="716" cy="666" rx="44" ry="20"/>
+			<ellipse cx="716" cy="666" rx="18" ry="7"/>
+			<path d="M178 855V935"/><path d="M223 849V941"/><path d="M269 855V935"/><path d="M450 855V935"/><path d="M495 849V941"/><path d="M541 855V935"/><path d="M722 855V935"/><path d="M767 849V941"/><path d="M813 855V935"/><path d="M994 855V935"/><path d="M1039 849V941"/><path d="M1085 855V935"/>
+		</g>
+	</g>
+
+	<!-- Le métal : deux tôles, un cordon de soudure, des rivets -->
+	<g>
+		<rect x="46" y="47" width="1168" height="435" fill="url(#steel)" stroke="#11262b" stroke-width="8"/>
+		<path stroke="#f1f6f5" stroke-width="8" d="M54 55H1206"/>
+		<path fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="4" d="M97 127H544M172 173H665M97 236H430M138 305H613M750 144H1157M819 207H1111M750 293H1157"/>
+		<g fill="none" stroke-linecap="round" stroke-dasharray="0 20">
+			<path stroke="#5f7377" stroke-width="36" d="M704.5 64V465"/>
+			<path stroke="#adbcbd" stroke-width="14" d="M698.5 64V465"/>
+		</g>
+		<g fill="#5f7377"><circle cx="120" cy="419" r="26"/><circle cx="269" cy="419" r="26"/><circle cx="418" cy="419" r="26"/><circle cx="567" cy="419" r="26"/><circle cx="842" cy="419" r="26"/><circle cx="991" cy="419" r="26"/><circle cx="1140" cy="419" r="26"/></g>
+		<g fill="#d9e2e2"><circle cx="114" cy="413" r="17"/><circle cx="263" cy="413" r="17"/><circle cx="412" cy="413" r="17"/><circle cx="561" cy="413" r="17"/><circle cx="836" cy="413" r="17"/><circle cx="985" cy="413" r="17"/><circle cx="1134" cy="413" r="17"/></g>
+	</g>
+</svg>
