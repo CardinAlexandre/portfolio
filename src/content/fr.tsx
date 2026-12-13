@@ -85,4 +85,12 @@ export const fr: Content = {
 		],
 		more: 'Certifications : Microsoft Applied Skills, application web ASP.NET Core (2025), et anglais B2 Cambridge.',
 	},
+	project: {
+		title: 'eLibrary, mon projet personnel',
+		text: 'Une plateforme de gestion de bibliothèque en microservices .NET 8. Elle a deux interfaces, l’une en React, l’autre en Angular.',
+		link: 'Voir le code sur GitHub',
+		stackLabel: 'Architecture d’eLibrary, des interfaces aux données',
+		gateway: 'Passerelle d’API',
+		services: 'Microservices .NET 8',
+	},
 };

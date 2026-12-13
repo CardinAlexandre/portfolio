@@ -15,4 +15,5 @@ export interface Content {
 	hero: { title: [string, string]; lead: string; intro: ReactNode; downloadCv: string; cvFile: string; illustration: string };
 	path: { title: string; steps: { date: string; name: string; text: string; material?: Material }[]; more: string };
 	work: { title: string; tagsLabel: string; jobs: Job[]; more: string };
+	project: { title: string; text: string; link: string; stackLabel: string; gateway: string; services: string };
 }
