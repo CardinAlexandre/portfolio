@@ -26,7 +26,7 @@ export function Home({ content }: { content: Content }) {
 				<Project project={content.project} />
 				<Contact contact={content.contact} />
 			</main>
-			<Footer />
+			<Footer content={content} />
 		</>
 	);
 }

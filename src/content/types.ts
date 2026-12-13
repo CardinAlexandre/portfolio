@@ -20,4 +20,10 @@ export interface Content {
 	work: { title: string; tagsLabel: string; jobs: Job[]; more: string };
 	project: { title: string; text: string; link: string; stackLabel: string; gateway: string; services: string };
 	contact: { title: string; text: string; cvFr: string; cvEn: string };
+	legal: {
+		title: string;
+		metaTitle: string;
+		metaDescription: string;
+		sections: { title: string; paragraphs: ReactNode[] }[];
+	};
 }

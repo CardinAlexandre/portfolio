@@ -1,3 +1,4 @@
+import { MailLink } from '../components/MailLink';
 import { CV_EN } from './links';
 import type { Content } from './types';
 
@@ -104,5 +105,36 @@ export const en: Content = {
 		text: 'About a job, a technical question or some cabinetmaking advice.',
 		cvFr: 'CV in French',
 		cvEn: 'CV in English',
+	},
+	legal: {
+		title: 'Legal notice',
+		metaTitle: 'Legal notice, Alexandre Cardin',
+		metaDescription: 'Publisher, hosting and personal data for Alexandre Cardin’s website.',
+		sections: [
+			{
+				title: 'Publisher',
+				paragraphs: [
+					<>
+						This is a personal website published by Alexandre Cardin, in Toulouse, France, who is also its publication
+						director. Contact: <MailLink />.
+					</>,
+				],
+			},
+			{
+				title: 'Hosting',
+				paragraphs: ['The website is hosted by its publisher, on a personal server.'],
+			},
+			{
+				title: 'Personal data',
+				paragraphs: [
+					'This website uses no cookies, no analytics and no third-party services. The server keeps technical logs (IP address, requested page, date, browser), used for security and troubleshooting.',
+					'If you write to me, your address and message are only used to answer you. To access or delete your data, write to the same address. You can also lodge a complaint with the CNIL, the French data protection authority.',
+				],
+			},
+			{
+				title: 'Fonts',
+				paragraphs: ['Young Serif and Hanken Grotesk are distributed under the SIL Open Font License.'],
+			},
+		],
 	},
 };
