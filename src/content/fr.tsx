@@ -2,6 +2,8 @@ import { CV_FR } from './links';
 import type { Content } from './types';
 
 export const fr: Content = {
+	lang: 'fr',
+	languageName: 'Français',
 	nav: {
 		label: 'Navigation principale',
 		skip: 'Aller au contenu',

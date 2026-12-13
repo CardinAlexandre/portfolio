@@ -13,7 +13,7 @@ export function Home({ content }: { content: Content }) {
 			<a className="skip" href="#content">
 				{content.nav.skip}
 			</a>
-			<Header content={content}>
+			<Header content={content} page="home">
 				<a href="#path">{content.nav.path}</a>
 				<a href="#work">{content.nav.work}</a>
 				<a href="#project">{content.nav.project}</a>

@@ -1,0 +1,27 @@
+export type Lang = 'fr' | 'en';
+export type PageName = 'home';
+
+export interface Route {
+	path: string;
+	lang: Lang;
+	page: PageName;
+}
+
+export const routes: Route[] = [
+	{ path: '/', lang: 'fr', page: 'home' },
+	{ path: '/en/', lang: 'en', page: 'home' },
+];
+
+/** Accepte aussi une adresse sans barre finale, ou terminée par index.html. */
+export function findRoute(path: string): Route | undefined {
+	const normalized = path.replace(/index\.html$/, '').replace(/\/*$/, '/');
+	return routes.find((route) => route.path === normalized);
+}
+
+export function pathTo(page: PageName, lang: Lang): string {
+	return routes.find((route) => route.page === page && route.lang === lang)!.path;
+}
+
+export function otherLang(lang: Lang): Lang {
+	return lang === 'fr' ? 'en' : 'fr';
+}
