@@ -1,5 +1,5 @@
 export type Lang = 'fr' | 'en';
-export type PageName = 'home';
+export type PageName = 'home' | 'legal';
 
 export interface Route {
 	path: string;
@@ -10,6 +10,8 @@ export interface Route {
 export const routes: Route[] = [
 	{ path: '/', lang: 'fr', page: 'home' },
 	{ path: '/en/', lang: 'en', page: 'home' },
+	{ path: '/mentions-legales/', lang: 'fr', page: 'legal' },
+	{ path: '/en/legal-notice/', lang: 'en', page: 'legal' },
 ];
 
 /** Accepte aussi une adresse sans barre finale, ou terminée par index.html. */
