@@ -109,6 +109,40 @@ a:hover { text-decoration: underline; }
 .nav a { padding-block: 6px; }
 .nav__lang { color: var(--mist); }
 
+/* Accueil ---------------------------------------------------------------- */
+
+.hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 403px;
+	align-items: start;
+	gap: 64px;
+	padding-block: 79px 96px;
+}
+
+.hero h1 {
+	font-size: clamp(2.5rem, 1.6rem + 3.8vw, 4rem);
+	line-height: 1.1;
+	letter-spacing: -.01em;
+}
+
+.hero__lead { margin-top: 30px; font-size: 1.4375rem; line-height: 1.45; text-wrap: pretty; }
+.hero__intro { max-width: 570px; margin-top: 18px; color: var(--mist); }
+
+.hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; margin-top: 34px; }
+
+.button {
+	padding: 12px 24px;
+	background: var(--copper);
+	color: var(--night);
+	border-radius: var(--radius);
+	font-size: 1.0625rem;
+	font-weight: 600;
+	transition: background-color .15s;
+}
+.button:hover { background: #f6bf9d; text-decoration: none; }
+
+.hero__actions .link { padding-block: 10px; font-size: 1.0625rem; }
+
 /* Pied de page ----------------------------------------------------------- */
 
 .footer {

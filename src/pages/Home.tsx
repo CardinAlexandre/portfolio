@@ -1,5 +1,6 @@
 import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
+import { Hero } from '../components/Hero';
 import type { Content } from '../content/types';
 
 export function Home({ content }: { content: Content }) {
@@ -9,7 +10,9 @@ export function Home({ content }: { content: Content }) {
 				{content.nav.skip}
 			</a>
 			<Header content={content} />
-			<main id="content" />
+			<main id="content">
+				<Hero hero={content.hero} />
+			</main>
 			<Footer />
 		</>
 	);
