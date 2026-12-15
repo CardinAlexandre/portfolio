@@ -217,7 +217,7 @@ a:hover { text-decoration: underline; }
 /* Autres projets --------------------------------------------------------- */
 
 .others { padding-bottom: 102px; }
-.others__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 64px; margin-top: 36px; }
+.others__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 36px; }
 .others h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.4; }
 .others p { margin-top: 10px; color: var(--ivory-soft); }
 .others .link { display: inline-block; margin-top: 14px; padding-block: 4px; }
@@ -273,6 +273,7 @@ a:hover { text-decoration: underline; }
 	.hero { grid-template-columns: minmax(0, 1fr); gap: 72px; padding-block: 48px 88px; }
 	.hero__art { width: min(100%, 403px); margin-inline: auto; }
 	.project { grid-template-columns: minmax(0, 1fr); gap: 48px; padding-block: 80px; }
+	.others__list { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 }
 
 @media (max-width: 700px) {
@@ -283,7 +284,6 @@ a:hover { text-decoration: underline; }
 	.path__row, .job { grid-template-columns: minmax(0, 1fr); }
 	.work { padding-block: 68px; }
 	.others { padding-bottom: 72px; }
-	.others__list { grid-template-columns: minmax(0, 1fr); }
 	.job__date { padding: 0 0 4px; }
 	.contact { padding-block: 60px; }
 }
