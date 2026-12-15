@@ -214,6 +214,14 @@ a:hover { text-decoration: underline; }
 .stack .stack__core { min-height: 70px; background: var(--steel); color: var(--night); font-weight: 600; }
 .stack .stack__data { grid-column: span 2; }
 
+/* Autres projets --------------------------------------------------------- */
+
+.others { padding-bottom: 102px; }
+.others__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 64px; margin-top: 36px; }
+.others h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.4; }
+.others p { margin-top: 10px; color: var(--ivory-soft); }
+.others .link { display: inline-block; margin-top: 14px; padding-block: 4px; }
+
 /* Contact ---------------------------------------------------------------- */
 
 .contact {
@@ -274,6 +282,8 @@ a:hover { text-decoration: underline; }
 	.path { padding-bottom: 80px; }
 	.path__row, .job { grid-template-columns: minmax(0, 1fr); }
 	.work { padding-block: 68px; }
+	.others { padding-bottom: 72px; }
+	.others__list { grid-template-columns: minmax(0, 1fr); }
 	.job__date { padding: 0 0 4px; }
 	.contact { padding-block: 60px; }
 }
