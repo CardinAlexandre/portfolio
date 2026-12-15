@@ -1,5 +1,5 @@
 import { MailLink } from '../components/MailLink';
-import { CV_FR, GITHUB, MARKETPLACE } from './links';
+import { ATELIER, CV_FR, GITHUB, MARKETPLACE } from './links';
 import type { Content } from './types';
 
 export const fr: Content = {
@@ -107,6 +107,12 @@ export const fr: Content = {
 	others: {
 		title: 'Mes petits outils',
 		projects: [
+			{
+				name: 'Atelier',
+				text: 'Un optimiseur de découpe pour le travail du bois : on saisit ses pièces, il donne le plan et l’ordre des coupes. En .NET et React.',
+				link: 'Essayer Atelier en ligne',
+				url: ATELIER,
+			},
 			{
 				name: 'Lingua',
 				text: 'Une extension Chrome et une application mobile pour corriger, traduire et reformuler un texte sans quitter la page. En JavaScript, sans serveur.',

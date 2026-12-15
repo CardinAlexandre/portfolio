@@ -1,5 +1,5 @@
 import { MailLink } from '../components/MailLink';
-import { CV_EN, GITHUB, MARKETPLACE } from './links';
+import { ATELIER, CV_EN, GITHUB, MARKETPLACE } from './links';
 import type { Content } from './types';
 
 export const en: Content = {
@@ -111,6 +111,12 @@ export const en: Content = {
 	others: {
 		title: 'Small tools I made',
 		projects: [
+			{
+				name: 'Atelier',
+				text: 'A cut list optimizer for woodworkers: enter your parts, get the plan and the order of the cuts. In .NET and React.',
+				link: 'Try Atelier online',
+				url: ATELIER,
+			},
 			{
 				name: 'Lingua',
 				text: 'A Chrome extension and mobile app to correct, translate and rewrite text without leaving the page. In JavaScript, with no backend.',
