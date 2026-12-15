@@ -1,59 +1,64 @@
-# Site vitrine d'Alexandre Cardin
+# Portfolio
 
-Site en français et en anglais, en React et TypeScript avec Vite. Chaque page est générée en HTML au build, puis prise en charge par React dans le navigateur.
+**My personal website, in French and English: [welcome.cardinalexandre.fr](https://welcome.cardinalexandre.fr/en/)**
 
-## Structure
+I'm Alexandre Cardin, a .NET and React software engineer in Toulouse, France.
 
-```
-src/
-├── content/          Textes : fr.tsx et en.tsx, même structure (types.ts)
-├── components/       Sections de la page, en-tête, pied de page, balises <head>
-├── pages/            Accueil, mentions légales, page 404
-├── assets/           Illustrations SVG et polices (licence OFL)
-├── routes.ts         Adresses du site
-├── style.css         Tous les styles, couleurs et polices en tête
-├── main.tsx          Démarrage dans le navigateur
-└── entry-server.tsx  Rendu HTML pour le build
-public/               CV, favicon, image de partage, sitemap, licences des polices
-scripts/prerender.mjs Écrit les pages HTML dans dist/
-```
+[![Home page of the site](docs/home.png)](https://welcome.cardinalexandre.fr/en/)
 
-## Lancer en local
+## Built with
 
-Node 22.12 ou plus récent.
+React 19, TypeScript, Vite and Vitest. Served by nginx in Docker, on a Raspberry Pi.
+
+## Technical choices
+
+| Goal | Solution |
+|---|---|
+| Show the content right away, including to search engines | Each page is **rendered to HTML at build time**, then React takes over in the browser |
+| Keep both languages in sync | Both share the same TypeScript type: a missing text **breaks the build** |
+| Keep it simple | No router, UI library or CSS framework: four pages do not need them |
+| Send nothing to third parties | Fonts are self-hosted, and a strict **Content Security Policy** only allows the site's own files |
+| Update without fear | Tests run before each deployment, and the previous version **comes back automatically** if the new one does not respond |
+
+## Run it
+
+Requires Node 22.12 or later.
 
 ```bash
 npm install
 npm run dev
 ```
 
-| Commande | Effet |
+| Command | What it does |
 |---|---|
-| `npm test` | Vérifie les pages, les liens internes et les deux langues |
-| `npm run build` | Contrôle les types et génère `dist/` |
+| `npm test` | Checks the pages, the internal links and both languages |
+| `npm run build` | Checks the types and generates the site in `dist/` |
 
-Pour tester comme en production :
-
-```bash
-docker build -t vitrine .
-docker run --rm -p 8080:80 vitrine
-```
-
-## Modifier
-
-- **Un texte** : `src/content/fr.tsx` et `src/content/en.tsx`. TypeScript signale un texte manquant.
-- **Un CV** : remplacer le PDF dans `public/` en gardant son nom.
-- **Une nouvelle page** : l'ajouter dans `src/routes.ts`, `src/App.tsx` et `public/sitemap.xml`.
-
-## Déployer
-
-Le workflow `Deploy` se lance à la main depuis l'onglet Actions de GitHub, sur `master`. Il teste le site, construit l'image ARM, la pousse sur le registre privé, puis **remplace le site en ligne** sur le Raspberry Pi. Si le nouveau site ne répond pas, il remet l'ancien.
-
-L'environnement GitHub `AlexandreCardin` contient les secrets `REGISTRY_USERNAME`, `REGISTRY_PASSWORD`, `RASPBERRY_PI_HOST`, `RASPBERRY_PI_USER` et `RASPBERRY_PI_SSH_KEY`.
-
-Pour revenir à la version précédente, sur le Raspberry Pi :
+To run it as in production, on http://localhost:8080:
 
 ```bash
-docker rm -f cardinalexandre
-docker run -d --name cardinalexandre --restart unless-stopped --network proxy portfolio:previous
+docker build -t portfolio .
+docker run --rm -p 8080:80 portfolio
 ```
+
+## Structure
+
+```
+src/
+├── content/          Texts in French and English
+├── components/       Page sections, header and footer
+├── pages/            Home, legal notice, 404
+├── routes.ts         Site addresses
+├── main.tsx          Browser entry point
+└── entry-server.tsx  HTML rendering for the build
+scripts/prerender.mjs Writes the HTML pages
+public/               Resumes, icons, sitemap
+```
+
+## Deployment
+
+The `Deploy` workflow is started by hand from GitHub Actions. It tests the site, builds an ARM image and deploys it over SSH.
+
+## Credits
+
+The [Hanken Grotesk and Young Serif](public/licences) fonts are under the SIL Open Font License.
