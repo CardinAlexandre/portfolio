@@ -47,4 +47,13 @@ docker run --rm -p 8080:80 vitrine
 
 ## Déployer
 
-Le déploiement automatique n'est pas configuré dans ce dépôt.
+Le workflow `Deploy` se lance à la main depuis l'onglet Actions de GitHub, sur `master`. Il teste le site, construit l'image ARM, la pousse sur le registre privé, puis **remplace le site en ligne** sur le Raspberry Pi. Si le nouveau site ne répond pas, il remet l'ancien.
+
+L'environnement GitHub `AlexandreCardin` contient les secrets `REGISTRY_USERNAME`, `REGISTRY_PASSWORD`, `RASPBERRY_PI_HOST`, `RASPBERRY_PI_USER` et `RASPBERRY_PI_SSH_KEY`.
+
+Pour revenir à la version précédente, sur le Raspberry Pi :
+
+```bash
+docker rm -f cardinalexandre
+docker run -d --name cardinalexandre --restart unless-stopped --network proxy portfolio:previous
+```
