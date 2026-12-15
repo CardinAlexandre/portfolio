@@ -118,7 +118,7 @@ export const en: Content = {
 				url: `${GITHUB}/lingua`,
 			},
 			{
-				name: 'Explorer Find Button',
+				name: 'Explorer Search Button',
 				text: 'A VS Code extension that adds a button to search for a file in the Explorer. It is published on the Marketplace.',
 				link: 'View the extension on the Marketplace',
 				url: MARKETPLACE,
