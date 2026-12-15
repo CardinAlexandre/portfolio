@@ -1,5 +1,5 @@
 import { MailLink } from '../components/MailLink';
-import { CV_EN } from './links';
+import { CV_EN, GITHUB, MARKETPLACE } from './links';
 import type { Content } from './types';
 
 export const en: Content = {
@@ -19,7 +19,7 @@ export const en: Content = {
 		home: 'Home',
 		path: 'Background',
 		work: 'Experience',
-		project: 'Project',
+		project: 'Projects',
 		contact: 'Contact',
 	},
 	hero: {
@@ -107,6 +107,23 @@ export const en: Content = {
 		stackLabel: 'eLibrary architecture, from front ends to data',
 		gateway: 'API gateway',
 		services: '.NET 8 microservices',
+	},
+	others: {
+		title: 'Small tools I made',
+		projects: [
+			{
+				name: 'Lingua',
+				text: 'A Chrome extension and mobile app to correct, translate and rewrite text without leaving the page. In JavaScript, with no backend.',
+				link: 'View Lingua on GitHub',
+				url: `${GITHUB}/lingua`,
+			},
+			{
+				name: 'Explorer Find Button',
+				text: 'A VS Code extension that adds a button to search for a file in the Explorer. It is published on the Marketplace.',
+				link: 'View the extension on the Marketplace',
+				url: MARKETPLACE,
+			},
+		],
 	},
 	contact: {
 		title: 'Write to me',

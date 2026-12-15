@@ -20,6 +20,7 @@ export interface Content {
 	path: { title: string; steps: { date: string; name: string; text: string; material?: Material }[]; more: string };
 	work: { title: string; tagsLabel: string; jobs: Job[]; more: string };
 	project: { title: string; text: string; link: string; stackLabel: string; gateway: string; services: string };
+	others: { title: string; projects: { name: string; text: string; link: string; url: string }[] };
 	contact: { title: string; text: string; cvFr: string; cvEn: string };
 	legal: {
 		title: string;

@@ -32,6 +32,7 @@ it('garde le même nombre d’éléments en français et en anglais', () => {
 	const { fr, en } = contents;
 	expect(en.path.steps.length).toBe(fr.path.steps.length);
 	expect(en.work.jobs.map((job) => job.tags.length)).toEqual(fr.work.jobs.map((job) => job.tags.length));
+	expect(en.others.projects.map((project) => project.url)).toEqual(fr.others.projects.map((project) => project.url));
 	expect(en.legal.sections.length).toBe(fr.legal.sections.length);
 });
 
